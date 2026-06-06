@@ -2,7 +2,7 @@
 
 Ce projet contient l'ensemble des travaux pratiques du TP7 consacrés à la sérialisation des données, la gestion des versions (versioning), et la sécurité lors de la désérialisation.
 
-## 📁 Structure du Projet
+## Structure du Projet
 
 Le TP est divisé en 4 modules distincts :
 
@@ -28,7 +28,7 @@ Le TP est divisé en 4 modules distincts :
 
 ---
 
-## 🛠️ Installation (Environnement Virtuel)
+## Installation (Environnement Virtuel)
 
 Il est **fortement recommandé** d'utiliser un environnement virtuel Python pour installer les dépendances du projet, notamment `grpcio-tools` qui nous permet de compiler le code Protobuf automatiquement sans avoir à installer manuellement de logiciels sur le système.
 
@@ -57,7 +57,7 @@ pip install -r requirements.txt
 
 ---
 
-## 🚀 Exécution des Tests
+## Exécution des Tests
 
 Un script maître est fourni pour tester l'intégralité des TPs de manière automatisée. 
 
